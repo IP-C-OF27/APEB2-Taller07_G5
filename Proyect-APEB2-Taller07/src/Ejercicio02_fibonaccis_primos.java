@@ -29,12 +29,15 @@ public class Ejercicio02_fibonaccis_primos {
             sec++;
             esPrimo = true;
         }
-        System.out.println("");
+        System.out.print(b + "/" + sec + ", ");
+        fib = a + b;
+        a = b;
+        b = fib;
     }
 }
 /***
  * EVIDENCIA DEL RUN:
  run:
-1/2, 2/3, 3/5, 5/7, 8/11, 13/13, 21/17, 34/19, 55/23, 89/29, 
-BUILD SUCCESSFUL (total time: 0 seconds)
+1/2, 2/3, 3/5, 5/7, 8/11, 13/13, 21/17, 34/19, 55/23, 89/29, 89/30,
+* BUILD SUCCESSFUL (total time: 0 seconds)
  */

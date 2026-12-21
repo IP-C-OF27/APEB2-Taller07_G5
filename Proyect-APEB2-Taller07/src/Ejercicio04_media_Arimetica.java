@@ -17,13 +17,10 @@ public class Ejercicio04_media_Arimetica {
         int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
         int sumatoria = 0, conteoSup = 0, conteoInf = 0;
         double media = 0;
-
         for (int valor : arreglo) {
             sumatoria += valor;
         }
-
         media = sumatoria / arreglo.length;
-
         for (int i = 0; i < arreglo.length; i++) {
             if (arreglo[i] > media) {
                 conteoSup++;

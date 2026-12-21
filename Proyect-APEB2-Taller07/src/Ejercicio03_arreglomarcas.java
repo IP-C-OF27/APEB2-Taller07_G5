@@ -28,7 +28,7 @@ public class Ejercicio03_arreglomarcas {
             while (true) {
                 System.out.println("Deme marca: ");
                 marca = tcl.next();
-                char inicial = marca.charAt(i);
+                char inicial = marca.toUpperCase().charAt(0);
                 if (inicial != 'A' && inicial != 'C' && inicial != 'T') {
                     break;
                 } else {
