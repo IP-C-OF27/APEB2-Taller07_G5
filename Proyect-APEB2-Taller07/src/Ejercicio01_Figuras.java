@@ -70,7 +70,9 @@ public class Ejercicio01_Figuras {
             System.out.println("");
         }
     }
-}
+}  
+
+
 /***
  * EVIDENCIA DEL RUN:
  run:
