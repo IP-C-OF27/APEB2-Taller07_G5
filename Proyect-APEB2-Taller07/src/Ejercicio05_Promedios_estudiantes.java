@@ -17,7 +17,7 @@ import java.util.Scanner;
  * cualitativo ? Julia Johnson promedio: 7,00 promedio cualitativo ? Mark Cook
  * promedio: 6,10 promedio cualitativo ? Jennifer Manning promedio: 4,00
  * promedio cualitativo ? Juan Vasquez promedio: 8,00 promedio cualitativo ? "
- * @author NombreAutor @version 1.0
+ * @author NombreAutor Felipe, Sofia
  */
 public class Ejercicio05_Promedios_estudiantes {
 
