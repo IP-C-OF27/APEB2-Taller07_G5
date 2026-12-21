@@ -71,25 +71,6 @@ public class Ejercicio01_Figuras {
         }
     }
 }  
-
-
 /***
- * EVIDENCIA DEL RUN:
- run:
-Demel lim: 3
-Figura 1: 
-*
-**
-***
-Figura 2: 
-  *
- ***
-*****
-Figura 3
-  *
- ***
-*****
- ***
-  *
-BUILD SUCCESSFUL (total time: 2 seconds)
+
  */
