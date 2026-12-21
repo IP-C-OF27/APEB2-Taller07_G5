@@ -7,6 +7,7 @@ import java.util.Scanner;
  * @version 1.0
  */
 public class Ejercicio02_fibonaccis_primos {
+
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
         int a = 0, b = 1, fib, lim = 10, cantP = 1, sec = 2;
@@ -20,10 +21,10 @@ public class Ejercicio02_fibonaccis_primos {
                 }
             }
             if (esPrimo == true) {
+                System.out.print(b + "/" + sec + ", ");
                 fib = a + b;
                 a = b;
                 b = fib;
-                System.out.print(fib + "/" + sec + ", ");
                 cantP++;
             }
             sec++;
