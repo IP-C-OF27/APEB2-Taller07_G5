@@ -9,12 +9,12 @@ import java.util.Scanner;
 public class Ejercicio02_fibonaccis_primos {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
-        int a = 0, b = 1, fib, cantP = 1, sec = 2, lim = 10;
+        int a = 0, b = 1, fib, lim = 10, cantP = 1, sec = 2;
         boolean esPrimo = true;
         fib = a + b;
         while (cantP <= lim) {
-            for (int i = 2; i < sec; i++) {
-                if (sec % i == 0) {
+            for (int j = 2; j < sec; j++) {
+                if (sec % j == 0) {
                     esPrimo = false;
                     break;
                 }
@@ -29,15 +29,12 @@ public class Ejercicio02_fibonaccis_primos {
             sec++;
             esPrimo = true;
         }
-        System.out.print(b + "/" + sec + ", ");
-        fib = a + b;
-        a = b;
-        b = fib;
+        System.out.println("");
     }
 }
-/***
- * EVIDENCIA DEL RUN:
- run:
-1/2, 2/3, 3/5, 5/7, 8/11, 13/13, 21/17, 34/19, 55/23, 89/29, 89/30,
-* BUILD SUCCESSFUL (total time: 0 seconds)
+/**
+ * EVIDENCIA DEL RUN: 
+ * run:
+1/2, 2/3, 3/5, 5/7, 8/11, 13/13, 21/17, 34/19, 55/23, 89/29, 
+BUILD SUCCESSFUL (total time: 0 seconds)
  */
