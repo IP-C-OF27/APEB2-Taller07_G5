@@ -72,5 +72,27 @@ public class Ejercicio01_Figuras {
     }
 }  
 /***
-
+Figura 1: 
+*
+**
+***
+****
+*****
+Figura 2: 
+    *
+   ***
+  *****
+ *******
+*********
+Figura 3
+    *
+   ***
+  *****
+ *******
+*********
+ *******
+  *****
+   ***
+    *
+BUILD SUCCESSFUL (total time: 1 second)
  */
